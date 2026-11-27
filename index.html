@@ -50,7 +50,7 @@
             </div>
             <!----preloader----->
             <!----header----->
-            <?php include 'header.html'?>
+            <div id="header-placeholder"></div>
             <!----header----->
             <!--===============PAGE CONTENT==============-->
             <!--===============PAGE CONTENT==============-->
@@ -546,7 +546,7 @@
             </div>
         </div>
         <!-- footer -->
-        <?php include 'footer.html' ?>
+        <div id="footer-placeholder"></div>
         <!---==============mobile menu =================-->
         <div class="crt_mobile_menu">
             <div class="menu-backdrop"></div>
@@ -737,7 +737,24 @@
     <!-- main-js -->
     <script type='text/javascript' src='assets/js/creote-extension.js'></script>
     <!---========================== javascript ==========================-->
+<script>
+    // Load Header
+    fetch('header.html')
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById('header-placeholder').innerHTML = data;
+        });
+
+    // Load Footer
+    fetch('footer.html')
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById('footer-placeholder').innerHTML = data;
+        });
+</script>
 </body>
+
+
 
 <!-- Mirrored from themepanthers.com/html/creote-html/home-10.html by HTTrack Website Copier/3.x [XR&CO'2014], Sat, 17 Oct 2026 04:24:13 GMT -->
 
