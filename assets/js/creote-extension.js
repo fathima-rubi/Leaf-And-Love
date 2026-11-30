@@ -577,7 +577,7 @@ $(document).ready(function() {
         
         $.ajax({
             type: 'POST',
-            url: 'send-email.php',
+            url: 'send-email.html',
             data: { name: name, email: email, message: message , subject: subject },
             success: function(data) {
                 $('#status').html("<div class='success'>Thank you for contacting us!</div>");
